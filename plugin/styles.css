@@ -1,0 +1,137 @@
+/* Container layout */
+.vault-chat-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+/* Messages area */
+.vault-chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 10px 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Message bubble base */
+.vault-chat-message {
+    max-width: 85%;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-size: 14px;
+    line-height: 1.4;
+    word-break: break-word;
+}
+
+/* User message bubble (aligned right with theme accent) */
+.vault-chat-message-user {
+    align-self: flex-end;
+    background-color: var(--interactive-accent);
+    color: var(--text-on-accent);
+    border-bottom-right-radius: 2px;
+}
+
+/* Assistant message bubble (aligned left with subtle border/background) */
+.vault-chat-message-assistant {
+    align-self: flex-start;
+    background-color: var(--background-secondary-alt);
+    color: var(--text-normal);
+    border-bottom-left-radius: 2px;
+    border: 1px solid var(--background-modifier-border);
+}
+
+.vault-chat-message-text {
+    overflow-wrap: anywhere;
+}
+
+.vault-chat-message-text > :first-child {
+    margin-top: 0;
+}
+
+.vault-chat-message-text > :last-child {
+    margin-bottom: 0;
+}
+
+.vault-chat-message-text pre {
+    overflow-x: auto;
+}
+
+.vault-chat-message-text table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+/* Sources */
+.vault-chat-sources {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px dashed var(--background-modifier-border);
+    font-size: 11px;
+    color: var(--text-muted);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    align-items: center;
+}
+
+.vault-chat-sources-label {
+    font-weight: bold;
+}
+
+.vault-chat-source-link {
+    background-color: var(--background-primary);
+    color: var(--text-link);
+    padding: 2px 6px;
+    border-radius: 4px;
+    border: 1px solid var(--background-modifier-border);
+    font-family: var(--font-monospace);
+    cursor: pointer;
+    transition: opacity 0.15s ease;
+}
+
+.vault-chat-source-link:hover {
+    opacity: 0.8;
+}
+
+/* Input area */
+.vault-chat-input-container {
+    display: flex;
+    gap: 8px;
+    padding: 10px 0 5px 0;
+    border-top: 1px solid var(--background-modifier-border);
+}
+
+.vault-chat-input {
+    flex: 1;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid var(--background-modifier-border);
+    background-color: var(--background-modifier-form-field);
+    color: var(--text-normal);
+    font-size: 14px;
+}
+
+.vault-chat-input:focus {
+    outline: none;
+    border-color: var(--interactive-accent);
+}
+
+.vault-chat-send-btn {
+    padding: 8px 16px;
+    background-color: var(--interactive-accent);
+    color: var(--text-on-accent);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.15s ease;
+}
+
+.vault-chat-send-btn:hover {
+    background-color: var(--interactive-accent-hover);
+}

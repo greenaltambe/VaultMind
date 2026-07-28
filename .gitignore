@@ -1,0 +1,14 @@
+.venv/
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+qdrant_storage/
+vault-temp/
+*.env
+backend/src/chunks.json
+backend/src/embedded_chunks.json
+.DS_Store
+plugin/main.js
+**/tests/**

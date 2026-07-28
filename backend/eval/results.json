@@ -1,0 +1,551 @@
+{
+  "metrics": {
+    "vector_only": {
+      "mean_recall@5": 0.85,
+      "mrr": 0.7583333333333333
+    },
+    "hybrid": {
+      "mean_recall@5": 0.85,
+      "mrr": 0.7583333333333333
+    }
+  },
+  "queries": [
+    {
+      "question": "Highest court rank in QIN",
+      "expected_note_titles": [
+        "Glossary",
+        "QIN"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Minister Lu",
+          "Changwen",
+          "Glossary",
+          "QIN",
+          "Requirements gathering"
+        ],
+        "recall@5": 1.0,
+        "rr": 0.3333333333333333
+      },
+      "hybrid": {
+        "retrieved": [
+          "Minister Lu",
+          "Changwen",
+          "Glossary",
+          "QIN",
+          "Requirements gathering",
+          "Week - 2",
+          "Major Project Home",
+          "Kingdom - Home",
+          "Zhuang Xiang"
+        ],
+        "recall@5": 1.0,
+        "rr": 0.3333333333333333
+      }
+    },
+    {
+      "question": "Who killed Changweng?",
+      "expected_note_titles": [
+        "Wang Yi"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Changwen",
+          "Minister Lu",
+          "QIN",
+          "Glossary",
+          "Hunter x hunter"
+        ],
+        "recall@5": 0.0,
+        "rr": 0.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Changwen",
+          "Minister Lu",
+          "QIN",
+          "Glossary",
+          "Hunter x hunter",
+          "Kingdom - Home",
+          "Zhuang Xiang"
+        ],
+        "recall@5": 0.0,
+        "rr": 0.0
+      }
+    },
+    {
+      "question": "True power holder in QIN",
+      "expected_note_titles": [
+        "Minister Lu"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Minister Lu",
+          "Changwen",
+          "QIN",
+          "Requirements gathering",
+          "Backtracking - Claude"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Minister Lu",
+          "Changwen",
+          "QIN",
+          "Requirements gathering",
+          "Backtracking - Claude",
+          "Week - 2",
+          "Major Project Home",
+          "Glossary",
+          "Zhuang Xiang"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      }
+    },
+    {
+      "question": "How to enable sudo password feedback?",
+      "expected_note_titles": [
+        "Turning Gnome to TWM"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Turning Gnome to TWM",
+          "Hyprland Setup",
+          "Madokami",
+          "Firefox issue fixes"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Turning Gnome to TWM",
+          "Hyprland Setup",
+          "Madokami",
+          "Firefox issue fixes",
+          "Fedora hardware acceleration and codec support stremio"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      }
+    },
+    {
+      "question": "Gnome keyboard shortcut for Nautilus",
+      "expected_note_titles": [
+        "Turning Gnome to TWM"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Turning Gnome to TWM"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Turning Gnome to TWM"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      }
+    },
+    {
+      "question": "How to fix the suspend issue in Fedora for Nvidia?",
+      "expected_note_titles": [
+        "Changes I made to try to fix suspend issue in fedora"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Firefox issue fixes",
+          "Changes I made to try to fix suspend issue in fedora",
+          "_00 Inbox Home",
+          "Fedora hardware acceleration and codec support stremio",
+          "_00 Areas Home"
+        ],
+        "recall@5": 1.0,
+        "rr": 0.5
+      },
+      "hybrid": {
+        "retrieved": [
+          "Firefox issue fixes",
+          "Changes I made to try to fix suspend issue in fedora",
+          "_00 Inbox Home",
+          "Fedora hardware acceleration and codec support stremio",
+          "_00 Areas Home"
+        ],
+        "recall@5": 1.0,
+        "rr": 0.5
+      }
+    },
+    {
+      "question": "What is the client ID and secret for the Anilist API?",
+      "expected_note_titles": [
+        "Anilist api"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Anilist api",
+          "Final features and Gap identification",
+          "Stremio - Setup",
+          "Requirements gathering",
+          "Firefox issue fixes"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Anilist api",
+          "Final features and Gap identification",
+          "Stremio - Setup",
+          "Requirements gathering",
+          "Firefox issue fixes",
+          "Week - 2",
+          "Fedora hardware acceleration and codec support stremio",
+          "Major Project Home"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      }
+    },
+    {
+      "question": "Sliding window problems",
+      "expected_note_titles": [
+        "Leetcode Problems",
+        "Sliding Window"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Leetcode Problems",
+          "Sliding Window",
+          "Firefox issue fixes"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Leetcode Problems",
+          "Sliding Window",
+          "Firefox issue fixes",
+          "Dynamic Programming",
+          "Fedora hardware acceleration and codec support stremio",
+          "Backtracking"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      }
+    },
+    {
+      "question": "Maximum number of vowels in a substring Leetcode solution",
+      "expected_note_titles": [
+        "Sliding Window"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Dynamic Programming"
+        ],
+        "recall@5": 0.0,
+        "rr": 0.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Dynamic Programming",
+          "Leetcode Problems"
+        ],
+        "recall@5": 0.0,
+        "rr": 0.0
+      }
+    },
+    {
+      "question": "DNA Sequences Leetcode solution",
+      "expected_note_titles": [
+        "Sliding Window"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Sliding Window",
+          "Dynamic Programming",
+          "Backtracking - Claude"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Sliding Window",
+          "Dynamic Programming",
+          "Backtracking - Claude",
+          "Leetcode Problems"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      }
+    },
+    {
+      "question": "Who is the King of QIN?",
+      "expected_note_titles": [
+        "Ying Zheng"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Minister Lu",
+          "Changwen",
+          "QIN",
+          "Glossary",
+          "Zhuang Xiang"
+        ],
+        "recall@5": 0.0,
+        "rr": 0.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Minister Lu",
+          "Changwen",
+          "QIN",
+          "Glossary",
+          "Zhuang Xiang",
+          "Kingdom - Home"
+        ],
+        "recall@5": 0.0,
+        "rr": 0.0
+      }
+    },
+    {
+      "question": "Accents and folder icons replacement extension",
+      "expected_note_titles": [
+        "Turning Gnome to TWM"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Turning Gnome to TWM",
+          "Fonts",
+          "Dynamic Programming"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Turning Gnome to TWM",
+          "Fonts",
+          "Dynamic Programming",
+          "Leetcode Problems"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      }
+    },
+    {
+      "question": "Maximum sum subarray of size k sliding window solution",
+      "expected_note_titles": [
+        "Sliding Window"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Sliding Window",
+          "Dynamic Programming"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Sliding Window",
+          "Dynamic Programming",
+          "Leetcode Problems"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      }
+    },
+    {
+      "question": "What replaces space bar extension in Gnome?",
+      "expected_note_titles": [
+        "Turning Gnome to TWM"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Turning Gnome to TWM"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Turning Gnome to TWM"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      }
+    },
+    {
+      "question": "Word meaning of Lidian in Kingdom Manga",
+      "expected_note_titles": [
+        "Glossary"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Glossary",
+          "Hunter x hunter",
+          "Kingdom - Home",
+          "Mangaka"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Glossary",
+          "Hunter x hunter",
+          "Kingdom - Home",
+          "Mangaka",
+          "Characters",
+          "QIN"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      }
+    },
+    {
+      "question": "Village Leader in Kingdom",
+      "expected_note_titles": [
+        "Glossary"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "QIN",
+          "Minister Lu",
+          "Glossary",
+          "Zhuang Xiang",
+          "Changwen"
+        ],
+        "recall@5": 1.0,
+        "rr": 0.3333333333333333
+      },
+      "hybrid": {
+        "retrieved": [
+          "QIN",
+          "Minister Lu",
+          "Glossary",
+          "Zhuang Xiang",
+          "Changwen",
+          "Kingdom - Home"
+        ],
+        "recall@5": 1.0,
+        "rr": 0.3333333333333333
+      }
+    },
+    {
+      "question": "What is the meaning of Shouji in Kingdom?",
+      "expected_note_titles": [
+        "Glossary"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Glossary",
+          "Kingdom - Home",
+          "QIN",
+          "Hunter x hunter",
+          "Minister Lu"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Glossary",
+          "Kingdom - Home",
+          "QIN",
+          "Hunter x hunter",
+          "Minister Lu",
+          "Characters",
+          "Changwen",
+          "Zhuang Xiang"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      }
+    },
+    {
+      "question": "Who was Zhuang Xiang made king by?",
+      "expected_note_titles": [
+        "Minister Lu"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Minister Lu",
+          "Changwen",
+          "QIN",
+          "Glossary",
+          "Zhuang Xiang"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Minister Lu",
+          "Changwen",
+          "QIN",
+          "Glossary",
+          "Zhuang Xiang",
+          "Kingdom - Home"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      }
+    },
+    {
+      "question": "Nvidia suspend service edit command",
+      "expected_note_titles": [
+        "Changes I made to try to fix suspend issue in fedora"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Changes I made to try to fix suspend issue in fedora",
+          "Suwayomi Linux",
+          "Turning Gnome to TWM",
+          "Stremio - Setup"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Changes I made to try to fix suspend issue in fedora",
+          "Suwayomi Linux",
+          "Turning Gnome to TWM",
+          "Stremio - Setup"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      }
+    },
+    {
+      "question": "Which program did I replace Kitty with in Gnome?",
+      "expected_note_titles": [
+        "Turning Gnome to TWM"
+      ],
+      "vector_only": {
+        "retrieved": [
+          "Turning Gnome to TWM",
+          "Suwayomi Linux"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "retrieved": [
+          "Turning Gnome to TWM",
+          "Suwayomi Linux"
+        ],
+        "recall@5": 1.0,
+        "rr": 1.0
+      }
+    }
+  ]
+}

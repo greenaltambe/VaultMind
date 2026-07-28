@@ -1,0 +1,9 @@
+{
+  "id": "valut-mind",
+  "name": "VaultMind",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Obsidian RAG chatbot plugin",
+  "author": "Greenaltambe",
+  "isDesktopOnly": false
+}

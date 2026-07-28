@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES6",
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "lib": ["DOM", "ES5", "ES6", "ES2015", "ES2017", "ES2020"],
+    "sourceMap": true,
+    "inlineSources": true,
+    "strict": true,
+    "noImplicitAny": true,
+    "moduleDetection": "force"
+  },
+  "include": ["**/*.ts"]
+}
